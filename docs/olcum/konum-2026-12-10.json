@@ -1,0 +1,14 @@
+{
+  "source": "Telefon (Galaxy A55), uygulamanın yerel kaydı: adb run-as com.likosertugrul.parknet cat shared_prefs/park.xml, 11 Aralık 2026 gecesi okundu",
+  "note": "Uygulama yalnızca son kaydı saklar; aynı sürüşteki aktivite ve elle kayıtların üzerine yazılmıştır. Koordinatlar gizlilik için çıkarıldı. Gerçek park noktası kaydedilmediği için konum hatası (metre) ölçülemedi; accuracyM GPS'in kendi tahminidir.",
+  "car_bluetooth_name": "CAR MULTIMEDIA",
+  "record": {
+    "trigger": "bluetooth",
+    "parkedAt": 1796936092250,
+    "parkedAt_istanbul": "2026-12-10 23:54:52",
+    "locationAt": 1796936093607,
+    "location_delay_s": 1.36,
+    "accuracyM": 12.743
+  },
+  "user_report": "Kullanıcı; Bluetooth, yürüme ve 'Park ettim' ile kaydın uygulama kapalıyken çalıştığını, hatırlatma ve QR girişinin çalıştığını bildirdi."
+}

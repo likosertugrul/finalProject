@@ -4,3 +4,39 @@
 .maplibregl-ctrl-attrib {
   color: #1b2221;
 }
+
+/* Tanıtım sayfası: gerçek sayıların durduğu asfalt şerit, iki temada da koyu */
+.asfalt {
+  --epoksi: #5fd0b0;
+  --soluk: #a5aeab;
+  --dolu: #ff9a80;
+  --murekkep: #eef1f0;
+  --cizgi: rgb(255 255 255 / 0.18);
+  background: #1e2120;
+  color: var(--murekkep);
+}
+@media (prefers-color-scheme: dark) {
+  .asfalt {
+    background: #262a29;
+  }
+}
+/* Yükseklik sınırı levhası */
+.levha-bar {
+  height: 18px;
+  background: repeating-linear-gradient(-45deg, var(--levha) 0 16px, #1b2221 16px 32px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .belir {
+      animation: belir linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 30%;
+    }
+  }
+}
+@keyframes belir {
+  from {
+    opacity: 0;
+    translate: 0 2.5rem;
+  }
+}

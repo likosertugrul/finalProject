@@ -13,11 +13,11 @@ Fazların içeriği aşağıdaki gibi kalır, yapım sırası teslime göre değ
 1. [x] Kurulum, şema, İSPARK verisi, güven fonksiyonu (Faz 0, 2): Supabase'e uygulandı (bölge: Mumbai, ap-south-1)
 2. [x] Sürücü haritası ve araç tipine göre arama (Faz 3): İSPARK (otomobil) + 6 simülasyon otoparkı (bütün tipler)
 3. [x] Rezervasyon, QR ve eşzamanlılık testi (Faz 5): sürücü tarafı tarayıcıda denendi; 200 eşzamanlı istekte fazla rezervasyon 0 (`docs/olcum/`). İki web sayfası arasında gerçek rezervasyon, QR'la giriş ve çıkış denendi (kamera görüntüsü taklit). Kullanıcı gerçek telefonla denedi ve çalıştığını söyledi (veritabanında giriş görüldü, gerçek cihazla çıkış ayrıca doğrulanmadı)
-4. [x] Sahip paneli: +1 / −1, kapasite, fiyat, QR okutma, otopark anahtarı; yönetici onayı (Faz 4). `apps/web/panel`; henüz yayında değil, bilgisayarda çalışır
-5. [ ] APK, "Park ettim", Bluetooth ile son konum; **araçta gerçek deneme** (Faz 1, 6): APK derlendi; sanal telefonda harita, "Park ettim" ve kapatıp açınca kaydın kalması denendi. Telefona kuruldu. **Araçta Bluetooth denemesi ertelendi (kullanıcı kararı), hâlâ yapılacak**
+4. [x] Sahip paneli: +1 / −1, kapasite, fiyat, QR okutma, otopark anahtarı; yönetici onayı (Faz 4). Yayında: panel https://parknet-panel.likosertugrul.com/panel, sürücü web https://parknet.likosertugrul.com (Vercel, GitHub `main`'den otomatik). Simülatör ve İSPARK yenileme hâlâ bilgisayarda (`npm run basla`)
+5. [x] APK, "Park ettim", Bluetooth ile son konum; **araçta gerçek deneme** (Faz 1, 6): APK derlendi; sanal telefonda harita, "Park ettim" ve kapatıp açınca kaydın kalması denendi. Telefona kuruldu. 10 Ara gecesi kullanıcı arabada denedi: Bluetooth, yürüme ve "Park ettim" çalıştı, uygulama kapalıyken (kullanıcının beyanı; ham veri alınmadı, doğruluk ölçülmedi)
 6. [ ] Ölçümler (Faz 10): çift rezervasyon, doluluk (simülasyon) ve İSPARK anlık görüntüsü `docs/olcum/`da. Doluluk ölçümü bir hata buldu: uzun kesintiden sonra yanlış sayı yeniden canlı oluyordu; `0006_outage.sql` ile düzeltildi. **Kalan:** son konum (araç denemesi)
 7. [ ] Rapor düzeltmeleri ve sonuçlar (Faz 11): `ParkNet_CE494_Report.docx` yazıldı, özgün dosya değişmedi. **Kalan:** kullanıcının okuması, kapaktaki "First Draft" ifadesi, yapay zekâ beyanı kuralı
-8. [ ] Kalan süreyle sırayla: üyelik + demo ödeme (Faz 7), kamera (Faz 8), tanıtım sayfası (Faz 9)
+8. [ ] Kalan süreyle sırayla: üyelik + demo ödeme (Faz 7), kamera (Faz 8), tanıtım sayfası (Faz 9). Tanıtım sayfası yapıldı (11 Ara): `apps/web/app/page.tsx`, gerçek veriyle asfalt şerit; Scrolltide/3dicons/Motion Primitives kullanılmadı
 
 Rapor düzeltmeleri (7) her durumda yapılır; süre azalırsa 8 bırakılır.
 
@@ -126,7 +126,7 @@ En belirsiz iki konu. Çalışmazsa planı şimdi değiştirmek ucuzdur.
 - [ ] Plaka ile giriş (simüle plaka okuyucu aynı fonksiyonu çağırır)
 - [ ] İptal, zamanlanmış `no_show`, süresini aşan araç
 - [ ] Aktif park ekranı: kalan süre
-- [ ] FCM: rezervasyon onayı ve süre hatırlatması. **Yerine (10 Ara):** telefonda zamanlanan yerel hatırlatma (`lib/notify.ts`): gelişten 15 dk önce, süre bitmeden 10 dk önce; uygulama kapalıyken de gelir, web'de yok. Telefonda henüz denenmedi. Sunucudan push (FCM) yapılmadı
+- [ ] FCM: rezervasyon onayı ve süre hatırlatması. **Yerine (10 Ara):** telefonda zamanlanan yerel hatırlatma (`lib/notify.ts`): gelişten 15 dk önce, süre bitmeden 10 dk önce; uygulama kapalıyken de gelir, web'de yok. Kullanıcı arabada denedi, çalıştı. Sunucudan push (FCM) yapılmadı
 
 **Bitti sayılır:** iki telefon ya da tarayıcı son yer için yarışıyor, yalnızca biri alıyor, diğeri anlaşılır mesaj görüyor.
 
@@ -224,4 +224,4 @@ Gerçek otoparklarla pilot, dinamik fiyat ve optimum yer atama, doluluk tahmini,
 - [x] **§3.7, rezervasyon yolu:** rezervasyon Next.js API'sinden değil, uygulamanın çağırdığı PostgreSQL fonksiyonundan geçer; mimari şekli buna göre kontrol edilmeli.
 - [x] **§3.7, panel ve doluluk alımı:** panel ve sayaçlar da Next.js API'si yerine veritabanı fonksiyonlarını çağırır (`gate`, `ingest`).
 - [x] **§3.5, QR:** kimin okuttuğu belirsiz; planda sürücü gösterir, otopark okutur.
-- [ ] **Rapor kopyası, bildirimler:** Tablo 1'deki "Online payment and push notifications: Not implemented" satırı ve 3.7'deki FCM cümlesi, yerel hatırlatmalar telefonda denendikten sonra güncellenecek (sunucudan push hâlâ yok).
+- [x] **Rapor kopyası, bildirimler:** Tablo 1'deki "Online payment and push notifications: Not implemented" satırı ve 3.7'deki FCM cümlesi, yerel hatırlatmalar telefonda denendikten sonra güncellenecek (sunucudan push hâlâ yok).
