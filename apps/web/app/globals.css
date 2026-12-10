@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "../../../packages/ui/theme.css";
+
+.maplibregl-ctrl-attrib {
+  color: #1b2221;
+}

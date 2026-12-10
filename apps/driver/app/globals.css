@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "../../../packages/ui/theme.css";
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.marker {
+  cursor: pointer;
+  background: var(--yuzey);
+  padding: 4px 4px 0;
+  font-size: 17px;
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.35);
+}
+.marker[data-level="unknown"] {
+  font-size: 11px;
+}
+.marker[data-level="live"],
+.marker[data-level="aging"] {
+  z-index: 1;
+}
+.marker[aria-pressed="true"] {
+  background: var(--levha);
+  z-index: 2;
+}
+.marker[aria-pressed="true"] .bay {
+  color: #1b2221;
+}
+.maplibregl-ctrl-attrib {
+  font-family: var(--font-sans);
+  color: #1b2221;
+}

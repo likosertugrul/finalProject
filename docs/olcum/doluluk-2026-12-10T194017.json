@@ -1,0 +1,167 @@
+{
+ "at": "2026-12-10T19:40:17.302Z",
+ "simulation": true,
+ "capacity": 80,
+ "days": 50,
+ "stay_minutes": 120,
+ "assumed": {
+  "barrier_miss": 0.01,
+  "camera_misread_per_space": 0.02,
+  "outage_minutes": [
+   600,
+   780
+  ]
+ },
+ "thresholds": {
+  "automatic": {
+   "live": 2,
+   "stale": 15
+  },
+  "camera": {
+   "live": 3,
+   "stale": 15
+  },
+  "ispark": {
+   "live": 5,
+   "stale": 30
+  },
+  "manual": {
+   "live": 5,
+   "stale": 60
+  }
+ },
+ "results": [
+  {
+   "name": "automatic",
+   "shown_pct": 100,
+   "live_pct": 100,
+   "mae_shown": 1.22,
+   "mae_live": 1.22,
+   "mae_aging": null,
+   "mae_hidden": null,
+   "mae_always_show": 1.22,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 62.1,
+   "always_show_free_when_full_pct": 62.1
+  },
+  {
+   "name": "automatic, 3 h outage, first version",
+   "shown_pct": 88.5,
+   "live_pct": 87.6,
+   "mae_shown": 16.09,
+   "mae_live": 16.23,
+   "mae_aging": 2.32,
+   "mae_hidden": 17.57,
+   "mae_always_show": 16.26,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 93.8,
+   "always_show_free_when_full_pct": 100,
+   "mae_after_outage": 30.56
+  },
+  {
+   "name": "automatic, 3 h outage, recount required",
+   "shown_pct": 42.7,
+   "live_pct": 41.8,
+   "mae_shown": 0.54,
+   "mae_live": 0.51,
+   "mae_aging": 2.32,
+   "mae_hidden": 22.91,
+   "mae_always_show": 13.37,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 0,
+   "always_show_free_when_full_pct": 100,
+   "mae_after_outage": null
+  },
+  {
+   "name": "camera, every 1 min",
+   "shown_pct": 100,
+   "live_pct": 100,
+   "mae_shown": 1.25,
+   "mae_live": 1.25,
+   "mae_aging": null,
+   "mae_hidden": null,
+   "mae_always_show": 1.25,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 85.2,
+   "always_show_free_when_full_pct": 85.2
+  },
+  {
+   "name": "camera, every 5 min",
+   "shown_pct": 100,
+   "live_pct": 60,
+   "mae_shown": 1.52,
+   "mae_live": 1.39,
+   "mae_aging": 1.71,
+   "mae_hidden": null,
+   "mae_always_show": 1.52,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 88.3,
+   "always_show_free_when_full_pct": 88.3
+  },
+  {
+   "name": "camera, every 10 min",
+   "shown_pct": 100,
+   "live_pct": 30,
+   "mae_shown": 1.78,
+   "mae_live": 1.36,
+   "mae_aging": 1.96,
+   "mae_hidden": null,
+   "mae_always_show": 1.78,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 90.7,
+   "always_show_free_when_full_pct": 90.7
+  },
+  {
+   "name": "manual, every 15 min",
+   "shown_pct": 100,
+   "live_pct": 33.3,
+   "mae_shown": 1.58,
+   "mae_live": 0.84,
+   "mae_aging": 1.95,
+   "mae_hidden": null,
+   "mae_always_show": 1.58,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 62.8,
+   "always_show_free_when_full_pct": 62.8
+  },
+  {
+   "name": "manual, every 30 min",
+   "shown_pct": 100,
+   "live_pct": 16.7,
+   "mae_shown": 2.41,
+   "mae_live": 0.83,
+   "mae_aging": 2.73,
+   "mae_hidden": null,
+   "mae_always_show": 2.41,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 68.2,
+   "always_show_free_when_full_pct": 68.2
+  },
+  {
+   "name": "manual, every 60 min",
+   "shown_pct": 100,
+   "live_pct": 8.3,
+   "mae_shown": 3.81,
+   "mae_live": 0.8,
+   "mae_aging": 4.08,
+   "mae_hidden": null,
+   "mae_always_show": 3.81,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 75.9,
+   "always_show_free_when_full_pct": 75.9
+  },
+  {
+   "name": "manual, every 120 min",
+   "shown_pct": 50,
+   "live_pct": 4.2,
+   "mae_shown": 3.81,
+   "mae_live": 0.8,
+   "mae_aging": 4.09,
+   "mae_hidden": 8.5,
+   "mae_always_show": 6.15,
+   "full_minutes": 1948,
+   "shown_free_when_full_pct": 37.4,
+   "always_show_free_when_full_pct": 79.4
+  }
+ ]
+}

@@ -1,0 +1,1856 @@
+{
+ "at": "2026-12-10T19:39:26.076Z",
+ "summary": {
+  "returned": 233,
+  "used": 230,
+  "with_time": 179,
+  "without_time": 51,
+  "without_time_empty_is_1": 51,
+  "live": 173,
+  "aging": 0,
+  "hidden": 57,
+  "median_age_min": 4.4
+ },
+ "rows": [
+  {
+   "id": 1751,
+   "capacity": 236,
+   "empty": 88,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2338,
+   "capacity": 65,
+   "empty": 14,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2452,
+   "capacity": 100,
+   "empty": 84,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3068,
+   "capacity": 1029,
+   "empty": 370,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3412,
+   "capacity": 250,
+   "empty": 227,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1913,
+   "capacity": 116,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 828,
+   "capacity": 27,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1663,
+   "capacity": 45,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3201,
+   "capacity": 70,
+   "empty": 70,
+   "updated": "2026-12-10T13:37:34.000Z",
+   "age_min": 361.8,
+   "level": "unknown"
+  },
+  {
+   "id": 2562,
+   "capacity": 159,
+   "empty": 44,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1963,
+   "capacity": 60,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 758,
+   "capacity": 30,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2802,
+   "capacity": 700,
+   "empty": 454,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2824,
+   "capacity": 150,
+   "empty": 76,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1797,
+   "capacity": 250,
+   "empty": 229,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1088,
+   "capacity": 270,
+   "empty": 263,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3087,
+   "capacity": 200,
+   "empty": 196,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2455,
+   "capacity": 400,
+   "empty": 199,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2885,
+   "capacity": 80,
+   "empty": 46,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2965,
+   "capacity": 106,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2576,
+   "capacity": 343,
+   "empty": 46,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3036,
+   "capacity": 1310,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3071,
+   "capacity": 100,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3187,
+   "capacity": 355,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2873,
+   "capacity": 120,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2820,
+   "capacity": 350,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2916,
+   "capacity": 1162,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3261,
+   "capacity": 525,
+   "empty": 188,
+   "updated": "2026-12-10T19:36:53.000Z",
+   "age_min": 2.5,
+   "level": "live"
+  },
+  {
+   "id": 2993,
+   "capacity": 663,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3447,
+   "capacity": 732,
+   "empty": 145,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2969,
+   "capacity": 740,
+   "empty": 256,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1465,
+   "capacity": 160,
+   "empty": 131,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3236,
+   "capacity": 200,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3051,
+   "capacity": 200,
+   "empty": 65,
+   "updated": "2026-12-10T19:34:59.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1104,
+   "capacity": 400,
+   "empty": 322,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2053,
+   "capacity": 300,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3301,
+   "capacity": 241,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2892,
+   "capacity": 110,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2909,
+   "capacity": 442,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2350,
+   "capacity": 650,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2468,
+   "capacity": 30,
+   "empty": 4,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3175,
+   "capacity": 205,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3479,
+   "capacity": 170,
+   "empty": 69,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2428,
+   "capacity": 120,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3382,
+   "capacity": 235,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3072,
+   "capacity": 143,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3257,
+   "capacity": 100,
+   "empty": 75,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1456,
+   "capacity": 192,
+   "empty": 161,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1455,
+   "capacity": 394,
+   "empty": 357,
+   "updated": "2026-12-10T19:34:41.000Z",
+   "age_min": 4.7,
+   "level": "live"
+  },
+  {
+   "id": 2273,
+   "capacity": 130,
+   "empty": 104,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2854,
+   "capacity": 277,
+   "empty": 260,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2866,
+   "capacity": 1000,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2150,
+   "capacity": 155,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1192,
+   "capacity": 204,
+   "empty": 110,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2960,
+   "capacity": 448,
+   "empty": 137,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2933,
+   "capacity": 510,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1503,
+   "capacity": 66,
+   "empty": 40,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2207,
+   "capacity": 144,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 782,
+   "capacity": 70,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2787,
+   "capacity": 100,
+   "empty": 94,
+   "updated": "2026-12-10T19:35:06.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 537,
+   "capacity": 33,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 539,
+   "capacity": 24,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1467,
+   "capacity": 350,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 540,
+   "capacity": 35,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3184,
+   "capacity": 50,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3030,
+   "capacity": 175,
+   "empty": 17,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2905,
+   "capacity": 200,
+   "empty": 3,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1298,
+   "capacity": 500,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 777,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 502,
+   "capacity": 65,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2228,
+   "capacity": 128,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 778,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1653,
+   "capacity": 175,
+   "empty": 119,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2164,
+   "capacity": 150,
+   "empty": 136,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2030,
+   "capacity": 92,
+   "empty": 46,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2237,
+   "capacity": 100,
+   "empty": 62,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 595,
+   "capacity": 33,
+   "empty": 33,
+   "updated": "2026-12-10T14:01:57.000Z",
+   "age_min": 337.4,
+   "level": "unknown"
+  },
+  {
+   "id": 1505,
+   "capacity": 50,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1522,
+   "capacity": 35,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3063,
+   "capacity": 81,
+   "empty": 51,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2147,
+   "capacity": 350,
+   "empty": 318,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3011,
+   "capacity": 68,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2366,
+   "capacity": 460,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3190,
+   "capacity": 610,
+   "empty": 270,
+   "updated": "2026-12-10T19:35:03.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2822,
+   "capacity": 325,
+   "empty": 46,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1328,
+   "capacity": 760,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3303,
+   "capacity": 367,
+   "empty": 251,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2287,
+   "capacity": 23,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 905,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2850,
+   "capacity": 110,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2215,
+   "capacity": 250,
+   "empty": 241,
+   "updated": "2026-12-10T18:05:01.000Z",
+   "age_min": 94.4,
+   "level": "unknown"
+  },
+  {
+   "id": 1475,
+   "capacity": 118,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1591,
+   "capacity": 200,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2238,
+   "capacity": 1074,
+   "empty": 1041,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1005,
+   "capacity": 135,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2971,
+   "capacity": 285,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1409,
+   "capacity": 233,
+   "empty": 179,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 3401,
+   "capacity": 256,
+   "empty": 230,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1704,
+   "capacity": 45,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3296,
+   "capacity": 202,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1879,
+   "capacity": 76,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2242,
+   "capacity": 300,
+   "empty": 214,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1423,
+   "capacity": 250,
+   "empty": 232,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1461,
+   "capacity": 135,
+   "empty": 128,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3053,
+   "capacity": 147,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1470,
+   "capacity": 197,
+   "empty": 63,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3235,
+   "capacity": 60,
+   "empty": 36,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 1525,
+   "capacity": 422,
+   "empty": 214,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2216,
+   "capacity": 1000,
+   "empty": 502,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2848,
+   "capacity": 347,
+   "empty": 210,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 377,
+   "capacity": 32,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1446,
+   "capacity": 142,
+   "empty": 85,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2838,
+   "capacity": 450,
+   "empty": 175,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1987,
+   "capacity": 540,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2332,
+   "capacity": 840,
+   "empty": 707,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1189,
+   "capacity": 600,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 157,
+   "capacity": 27,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1127,
+   "capacity": 200,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3173,
+   "capacity": 190,
+   "empty": 0,
+   "updated": "2026-12-10T19:38:50.000Z",
+   "age_min": 0.6,
+   "level": "live"
+  },
+  {
+   "id": 2793,
+   "capacity": 900,
+   "empty": 233,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2918,
+   "capacity": 310,
+   "empty": 192,
+   "updated": "2026-12-10T19:34:33.000Z",
+   "age_min": 4.8,
+   "level": "live"
+  },
+  {
+   "id": 2430,
+   "capacity": 1600,
+   "empty": 1231,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 507,
+   "capacity": 65,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1447,
+   "capacity": 124,
+   "empty": 49,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1655,
+   "capacity": 74,
+   "empty": 9,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1452,
+   "capacity": 173,
+   "empty": 137,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3445,
+   "capacity": 70,
+   "empty": 60,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2811,
+   "capacity": 200,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1474,
+   "capacity": 773,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2808,
+   "capacity": 1350,
+   "empty": 275,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1550,
+   "capacity": 75,
+   "empty": 65,
+   "updated": "2026-12-10T19:34:37.000Z",
+   "age_min": 4.8,
+   "level": "live"
+  },
+  {
+   "id": 1105,
+   "capacity": 90,
+   "empty": 65,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2994,
+   "capacity": 112,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1960,
+   "capacity": 700,
+   "empty": 629,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3434,
+   "capacity": 60,
+   "empty": 35,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1206,
+   "capacity": 200,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1528,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2449,
+   "capacity": 1500,
+   "empty": 1500,
+   "updated": "2026-12-10T17:59:29.000Z",
+   "age_min": 99.9,
+   "level": "unknown"
+  },
+  {
+   "id": 1529,
+   "capacity": 40,
+   "empty": 40,
+   "updated": "2026-12-10T09:36:34.000Z",
+   "age_min": 602.8,
+   "level": "unknown"
+  },
+  {
+   "id": 3074,
+   "capacity": 129,
+   "empty": 100,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 220,
+   "capacity": 100,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2882,
+   "capacity": 98,
+   "empty": 90,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2554,
+   "capacity": 1000,
+   "empty": 357,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1138,
+   "capacity": 100,
+   "empty": 100,
+   "updated": "2026-12-10T15:56:31.000Z",
+   "age_min": 222.9,
+   "level": "unknown"
+  },
+  {
+   "id": 3127,
+   "capacity": 456,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1859,
+   "capacity": 508,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1599,
+   "capacity": 150,
+   "empty": 119,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3193,
+   "capacity": 76,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2146,
+   "capacity": 156,
+   "empty": 25,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2335,
+   "capacity": 75,
+   "empty": 60,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1376,
+   "capacity": 130,
+   "empty": 127,
+   "updated": "2026-12-10T19:34:43.000Z",
+   "age_min": 4.7,
+   "level": "live"
+  },
+  {
+   "id": 2375,
+   "capacity": 242,
+   "empty": 90,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1546,
+   "capacity": 200,
+   "empty": 200,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2100,
+   "capacity": 250,
+   "empty": 198,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1472,
+   "capacity": 1000,
+   "empty": 867,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1568,
+   "capacity": 18,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2709,
+   "capacity": 60,
+   "empty": 49,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1471,
+   "capacity": 1000,
+   "empty": 828,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3152,
+   "capacity": 956,
+   "empty": 389,
+   "updated": "2026-12-10T19:35:07.000Z",
+   "age_min": 4.3,
+   "level": "live"
+  },
+  {
+   "id": 2870,
+   "capacity": 250,
+   "empty": 168,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 572,
+   "capacity": 15,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2556,
+   "capacity": 35,
+   "empty": 25,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1343,
+   "capacity": 170,
+   "empty": 139,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1988,
+   "capacity": 5022,
+   "empty": 4637,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 569,
+   "capacity": 24,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3073,
+   "capacity": 224,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1039,
+   "capacity": 80,
+   "empty": 37,
+   "updated": "2026-12-10T19:35:03.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3019,
+   "capacity": 937,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1466,
+   "capacity": 120,
+   "empty": 35,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2865,
+   "capacity": 100,
+   "empty": 66,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 248,
+   "capacity": 124,
+   "empty": 100,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2434,
+   "capacity": 100,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3263,
+   "capacity": 560,
+   "empty": 68,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 597,
+   "capacity": 36,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 297,
+   "capacity": 32,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1900,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 415,
+   "capacity": 35,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3082,
+   "capacity": 20,
+   "empty": 5,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2307,
+   "capacity": 120,
+   "empty": 100,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3268,
+   "capacity": 55,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3239,
+   "capacity": 113,
+   "empty": 97,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3299,
+   "capacity": 100,
+   "empty": 94,
+   "updated": "2026-12-10T19:39:07.000Z",
+   "age_min": 0.3,
+   "level": "live"
+  },
+  {
+   "id": 3273,
+   "capacity": 160,
+   "empty": 150,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1303,
+   "capacity": 1897,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1595,
+   "capacity": 1056,
+   "empty": 303,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 589,
+   "capacity": 22,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1486,
+   "capacity": 155,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1478,
+   "capacity": 130,
+   "empty": 100,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2948,
+   "capacity": 70,
+   "empty": 31,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2799,
+   "capacity": 130,
+   "empty": 121,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2372,
+   "capacity": 300,
+   "empty": 210,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2410,
+   "capacity": 104,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2088,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1958,
+   "capacity": 898,
+   "empty": 858,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2089,
+   "capacity": 11,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 36,
+   "capacity": 20,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2391,
+   "capacity": 250,
+   "empty": 232,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1730,
+   "capacity": 320,
+   "empty": 197,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1469,
+   "capacity": 1000,
+   "empty": 801,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2855,
+   "capacity": 47,
+   "empty": 20,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2385,
+   "capacity": 60,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2439,
+   "capacity": 367,
+   "empty": 0,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3400,
+   "capacity": 70,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3441,
+   "capacity": 430,
+   "empty": 256,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2816,
+   "capacity": 45,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1993,
+   "capacity": 300,
+   "empty": 256,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2406,
+   "capacity": 581,
+   "empty": 392,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3332,
+   "capacity": 50,
+   "empty": 38,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1468,
+   "capacity": 665,
+   "empty": 494,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1811,
+   "capacity": 150,
+   "empty": 99,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3057,
+   "capacity": 779,
+   "empty": 523,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2898,
+   "capacity": 125,
+   "empty": 27,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2345,
+   "capacity": 105,
+   "empty": 105,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1487,
+   "capacity": 397,
+   "empty": 343,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1929,
+   "capacity": 180,
+   "empty": 173,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 1621,
+   "capacity": 20,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 459,
+   "capacity": 61,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2441,
+   "capacity": 85,
+   "empty": 81,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2037,
+   "capacity": 324,
+   "empty": 287,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2036,
+   "capacity": 200,
+   "empty": 198,
+   "updated": "2026-12-10T19:35:02.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 3404,
+   "capacity": 114,
+   "empty": 84,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2805,
+   "capacity": 700,
+   "empty": 664,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 2175,
+   "capacity": 4023,
+   "empty": 3915,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 991,
+   "capacity": 50,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 2920,
+   "capacity": 676,
+   "empty": 212,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 994,
+   "capacity": 40,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 3406,
+   "capacity": 269,
+   "empty": 109,
+   "updated": "2026-12-10T19:35:01.000Z",
+   "age_min": 4.4,
+   "level": "live"
+  },
+  {
+   "id": 974,
+   "capacity": 145,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 1133,
+   "capacity": 500,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  },
+  {
+   "id": 315,
+   "capacity": 50,
+   "empty": 1,
+   "updated": null,
+   "age_min": null,
+   "level": "unknown"
+  }
+ ]
+}

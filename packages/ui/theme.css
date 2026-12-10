@@ -1,0 +1,87 @@
+/* İki uygulamanın ortak dili: renkler, yazı tipleri, imza öğe */
+:root {
+  color-scheme: light dark;
+  --beton: #e6eae8;
+  --yuzey: #ffffff;
+  --murekkep: #1b2221;
+  --soluk: #55615e;
+  --cizgi: rgb(27 34 33 / 0.16);
+  --epoksi: #0a6652;
+  --epoksi-ustu: #ffffff;
+  --levha: #ffc82e;
+  --dolu: #a8321a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --beton: #191b1a;
+    --yuzey: #222524;
+    --murekkep: #f0f2f1;
+    --soluk: #a5aeab;
+    --cizgi: rgb(255 255 255 / 0.14);
+    --epoksi: #5fd0b0;
+    --epoksi-ustu: #10201b;
+    --dolu: #ff9a80;
+  }
+}
+@theme inline {
+  --color-beton: var(--beton);
+  --color-yuzey: var(--yuzey);
+  --color-murekkep: var(--murekkep);
+  --color-soluk: var(--soluk);
+  --color-cizgi: var(--cizgi);
+  --color-epoksi: var(--epoksi);
+  --color-epoksi-ustu: var(--epoksi-ustu);
+  --color-levha: var(--levha);
+  --color-dolu: var(--dolu);
+  --font-sans: var(--font-overpass), system-ui, sans-serif;
+  --font-stencil: var(--font-stencil-one), var(--font-overpass), sans-serif;
+}
+
+body {
+  background: var(--beton);
+  color: var(--murekkep);
+  font-family: var(--font-sans);
+}
+:focus-visible {
+  outline: 3px solid var(--levha);
+  outline-offset: 2px;
+}
+
+/* İmza öğe: park yeri çizgileri içinde boyalı sayı. Boyanın durumu verinin güvenini anlatır. */
+.bay {
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--font-stencil);
+  line-height: 1;
+  color: var(--epoksi);
+  border: 0.1em solid currentColor;
+  border-bottom: 0;
+  min-width: 2.1em;
+  height: 1.7em;
+  padding: 0.12em 0.2em 0;
+  font-variant-numeric: tabular-nums;
+}
+.bay[data-full="true"] {
+  color: var(--dolu);
+}
+.bay[data-level="aging"] {
+  border-style: dashed;
+  border-bottom: 0;
+}
+.bay[data-level="aging"] > .paint {
+  mask-image: repeating-linear-gradient(115deg, #000 0 0.1em, rgb(0 0 0 / 0.42) 0.1em 0.17em);
+}
+.bay[data-level="unknown"] {
+  color: var(--soluk);
+  border-style: dotted;
+  border-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
