@@ -61,6 +61,11 @@ const MESSAGES: Record<string, string> = {
   count_first: "Önce boş yer sayısını gir.",
   forbidden: "Bu otopark için yetkin yok.",
   invalid_credentials: "E-posta ya da şifre yanlış.",
+  user_already_exists: "Bu e-postayla bir hesap var. Giriş yap.",
+  weak_password: "Şifre en az 6 karakter olmalı.",
+  email_address_invalid: "E-posta adresini kontrol et.",
+  email_not_confirmed: "E-postana gelen bağlantıyla hesabını onayla, sonra giriş yap.",
+  over_email_send_rate_limit: "Çok fazla e-posta gönderildi. Birkaç dakika sonra yeniden dene.",
   "22P02": "Bu bir ParkNet giriş kodu değil.",
   "23514": "Değerlerden biri sınırların dışında. Saatleri, yüksekliği ve kapasiteleri kontrol et.",
 };

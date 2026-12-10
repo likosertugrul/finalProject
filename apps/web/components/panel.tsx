@@ -18,25 +18,47 @@ export function Panel() {
 }
 
 function SignIn() {
+  const [isNew, setNew] = useState(false);
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState("");
+  const [sent, setSent] = useState(false);
   async function submit(e: React.SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
+    setSent(false);
+    const who = { email: String(f.get("email")).trim(), password: String(f.get("password")) };
     setBusy(true);
-    const { error } = await db.auth.signInWithPassword({ email: String(f.get("email")).trim(), password: String(f.get("password")) });
-    if (error) setNote(explain(error));
+    setNote("");
+    if (isNew) {
+      const { data, error } = await db.auth.signUp({ ...who, options: { emailRedirectTo: `${location.origin}/panel` } });
+      if (error) setNote(explain(error));
+      else if (!data.session) {
+        setNew(false);
+        setSent(true);
+        setNote("Hesabını onaylaman için e-posta gönderdik. Bağlantıya tıkladıktan sonra buradan giriş yap.");
+      }
+    } else {
+      const { error } = await db.auth.signInWithPassword(who);
+      if (error) setNote(explain(error));
+    }
     setBusy(false);
   }
   return (
     <main className="mx-auto grid min-h-dvh max-w-sm content-center p-5">
       <h1 className="border-8 border-b-0 border-epoksi px-5 pt-6 pb-2 font-stencil text-4xl text-epoksi">ParkNet</h1>
       <form onSubmit={submit} className="mt-6 grid gap-4 text-sm">
-        <p className="text-base">Otoparkını yönetmek için giriş yap. Sürücü uygulamasındaki hesabın burada da geçerli.</p>
+        <p className="text-base">
+          {isNew
+            ? "Hesap aç, otoparkını ekle. Yönetici onayladıktan sonra otoparkın sürücülere görünür."
+            : "Otoparkını yönetmek için giriş yap. Sürücü uygulamasındaki hesabın burada da geçerli."}
+        </p>
         <label>E-posta<input className={field} name="email" type="email" autoComplete="email" required /></label>
-        <label>Şifre<input className={field} name="password" type="password" autoComplete="current-password" required /></label>
-        <Note>{note}</Note>
-        <button className={primary} disabled={busy}>Giriş yap</button>
+        <label>Şifre<input className={field} name="password" type="password" minLength={6} autoComplete={isNew ? "new-password" : "current-password"} required /></label>
+        <Note good={sent}>{note}</Note>
+        <button className={primary} disabled={busy}>{isNew ? "Hesap aç" : "Giriş yap"}</button>
+        <button type="button" className="h-12 font-semibold underline" onClick={() => { setNew(!isNew); setNote(""); setSent(false); }}>
+          {isNew ? "Hesabım var, giriş yap" : "Hesabım yok, hesap aç"}
+        </button>
       </form>
     </main>
   );
