@@ -19,3 +19,6 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Yerel park eklentisi ve alıcıları yansımayla çağrılır
+-keep class com.likosertugrul.parknet.** { *; }
