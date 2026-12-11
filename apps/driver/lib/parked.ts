@@ -26,6 +26,8 @@ type ParkPlugin = {
 };
 export const Park = registerPlugin<ParkPlugin>("Park");
 export const isAndroid = () => Capacitor.getPlatform() === "android";
+/** Web sürümünden Android uygulamasına geçiş (apps/web/public/ParkNet.apk) */
+export const APK_URL = "https://parknet.likosertugrul.com/ParkNet.apk";
 
 const KEY = "parknet.parked";
 export async function getParked(): Promise<Parked | null> {

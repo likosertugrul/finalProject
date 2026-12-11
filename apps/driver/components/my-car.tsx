@@ -2,7 +2,7 @@
 import { Bluetooth, Footprints, Navigation } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { primary } from "./account";
-import { getParked, isAndroid, Park, parkHere, setParked, type Device, type Parked } from "@/lib/parked";
+import { APK_URL, getParked, isAndroid, Park, parkHere, setParked, type Device, type Parked } from "@/lib/parked";
 
 const TRIGGER = { bluetooth: "Araç Bluetooth'u kapanınca kaydedildi", activity: "Araçtan inip yürüyünce kaydedildi", manual: "Sen kaydettin" };
 const when = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
@@ -99,7 +99,7 @@ function AutoSave() {
   }, [android]);
 
   if (!android)
-    return <p className="mt-6 border-t border-cizgi pt-5 text-sm text-soluk">Park yerini kendiliğinden kaydetme yalnızca Android uygulamasında var. Burada “Park ettim” ile kaydedebilirsin; kayıt bu tarayıcıda kalır.</p>;
+    return <p className="mt-6 border-t border-cizgi pt-5 text-sm text-soluk">Park yerini kendiliğinden kaydetme yalnızca <a href={APK_URL} download className="font-bold text-epoksi underline underline-offset-4">Android uygulamasında</a> var. Burada “Park ettim” ile kaydedebilirsin; kayıt bu tarayıcıda kalır.</p>;
 
   // Android, arka plan iznini ancak normal konum izninden sonra ve ayrı sorar
   async function locationOk() {
