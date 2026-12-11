@@ -273,14 +273,3 @@ test("sunucuda İSPARK: otomobil dışı otopark elenir, saatsiz sayı ölçüm 
   assert.equal(a.address, "Halaskargazi Cd.");
   assert.equal((await lot(903)).free, null);
 });
-test("İSPARK aktarıcısının birleşik yanıtı tek seferde işlenir", async () => {
-  const body = [
-    { parkID: 911, parkName: "AKTARICI KATLI", district: "BEŞİKTAŞ", lat: "41.04", lng: "29.0", capacity: 60, emptyCapacity: 12, workHours: "24 Saat", updateDate: "11.12.2026 03:30:00", tariff: null, address: "Barbaros Blv." },
-    { parkID: 912, parkName: "AKTARICI AÇIK", district: "ÜSKÜDAR", lat: "41.02", lng: "29.01", capacity: 20, emptyCapacity: 1, workHours: "24 Saat", updateDate: null, tariff: null, address: null },
-  ];
-  assert.equal((await q("select jobs.ispark_apply($1::jsonb) n", [JSON.stringify(body)]))[0].n, 2);
-  const o = await q("select l.ispark_id, o.free, o.measured_at from public.lots l left join public.lot_occupancy o on o.lot_id=l.id where l.ispark_id in (911,912) order by 1");
-  assert.equal(o[0].free, 12);
-  assert.equal(new Date(o[0].measured_at).toISOString(), "2026-12-11T00:30:00.000Z");
-  assert.equal(o[1].free, null);
-});

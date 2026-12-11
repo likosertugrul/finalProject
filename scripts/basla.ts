@@ -1,6 +1,6 @@
 /**
  * Her şeyi tek terminalde açar: npm run basla
- * Panel (3200) ve sürücü sayfası (3201). Kapanan parça yeniden başlar;
+ * Panel (3200), sürücü sayfası (3201) ve İSPARK aktarımı. Kapanan parça yeniden başlar;
  * .env.local değişince hepsi yeni ayarla açılır. Durdurmak için Ctrl+C.
  */
 import { spawn, type ChildProcess } from "node:child_process";
@@ -10,7 +10,9 @@ import { connect } from "node:net";
 const PARTS = [
   { name: "panel", script: "dev", port: 3200 },
   { name: "sürücü", script: "dev:driver", port: 3201 },
-  // Simülatör ve İSPARK aktarımı sunucuda çalışır (supabase/migrations/0007, 0008); yerelde de açmak aynı sayıları iki kez değiştirir.
+  // Simülatör sunucuda çalışır (migration 0007); yerelde de açmak aynı sayıları iki kez değiştirir.
+  // İBB servisi yurt dışından erişilemediği için İSPARK buradan, Türkiye'deki bilgisayardan yenilenir (migration 0008).
+  { name: "ispark", script: "ispark:surekli" },
 ];
 const busy = (port: number) => new Promise<boolean>((r) => {
   const s = connect(port, "localhost", () => { s.destroy(); r(true); }).on("error", () => r(false));
