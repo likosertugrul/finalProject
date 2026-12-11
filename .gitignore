@@ -33,3 +33,4 @@ ParkNet_CE494_First_Draft*.docx
 *Proje-Yazim-Kilavuzu*.docx
 ~$*
 apps/driver/android/keystore.properties
+!apps/web/public/ParkNet.apk

@@ -64,6 +64,9 @@ export default async function Page() {
               <a href={APP_URL} className={`${button} bg-epoksi text-epoksi-ustu`}>Uygulamayı aç</a>
               <Link href="/panel" className={`${button} border border-cizgi bg-yuzey`}>Otoparkını ekle</Link>
             </div>
+            <p className="mt-4 text-sm text-soluk">
+              Android telefonda: <a href="/ParkNet.apk" download className="font-bold text-current underline underline-offset-4">uygulamayı indir</a> (APK, 5 MB). Park yerini kendiliğinden kaydetme yalnızca bu sürümde çalışır.
+            </p>
           </div>
         </section>
 
