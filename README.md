@@ -11,7 +11,6 @@ CE494 Bitirme Projesi, Altınbaş Üniversitesi Bilgisayar Mühendisliği. Ertu�
 | Tanıtım sayfası | https://parknet.likosertugrul.com |
 | Sürücü uygulaması (web) | https://parknet-app.likosertugrul.com |
 | Otopark sahibi ve yönetici paneli | https://parknet.likosertugrul.com/panel |
-| Android uygulaması (APK) | [Releases](../../releases/latest) |
 
 Sahip panelinde hesap açılabilir. Eklenen otopark, yönetici onayladıktan sonra sürücülere görünür.
 
