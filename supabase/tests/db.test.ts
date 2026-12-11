@@ -237,3 +237,50 @@ test("uzun kesintiden sonra otomatik sayı, tam sayım gelmeden canlanmaz", asyn
   assert.equal(await beat(), true);
   await rec(null, -1);
 });
+test("sunucu simülatörü: başlangıç sayımı, kesinti sonrası tam sayım, panel sayısına dokunmama", async () => {
+  const SIM = "51300000-0000-4000-8000-000000000099";
+  await q("insert into public.lots (id,name,lat,lng,status,is_simulated) values ($1,'Sim',41,29,'approved',true)", [SIM]);
+  await q("insert into public.lot_capacities values ($1,'car',40,0,5000), ($1,'van',5,0,8000)", [SIM]);
+  await q("insert into jobs.sim_lots values ($1,'automatic')", [SIM]);
+  const occ = async () => (await q("select type, free, source from public.lot_occupancy where lot_id=$1 order by type", [SIM]));
+  await q("select jobs.sim_tick()");
+  assert.equal((await occ()).length, 2);
+  await q("update public.lot_occupancy set measured_at=now()-interval '1 hour', heartbeat_at=now()-interval '1 hour', reset_at=now()-interval '1 hour' where lot_id=$1", [SIM]);
+  await q("select jobs.sim_tick()"); // count_first hatası vermeden tam sayımla canlanır
+  assert.equal((await q("select count(*)::int n from public.lot_occupancy where lot_id=$1 and measured_at > now()-interval '1 minute'", [SIM]))[0].n, 2);
+  for (let i = 0; i < 20; i++) await q("select jobs.sim_tick()");
+  for (const r of await occ()) assert.ok(r.free >= 0 && r.free <= (r.type === "car" ? 40 : 5));
+  await q("update jobs.sim_lots set source='manual' where lot_id=$1", [SIM]);
+  await q("select public.record_occupancy($1,'car','manual',17,null,now())", [SIM]);
+  await q("select jobs.sim_tick()");
+  assert.equal((await occ()).find((r) => r.type === "car")!.free, 17);
+});
+test("sunucuda İSPARK: otomobil dışı otopark elenir, saatsiz sayı ölçüm sayılmaz", async () => {
+  const list = [
+    { parkID: 901, parkName: "DENEME KATLI OTOPARKI", district: "ŞİŞLİ", lat: "41.05", lng: "28.99", capacity: 100, emptyCapacity: 37, workHours: "08:00-22:00" },
+    { parkID: 902, parkName: "DENEME TIR PARKI", district: "TUZLA", lat: "40.8", lng: "29.3", capacity: 50, emptyCapacity: 10, workHours: "24 Saat" },
+    { parkID: 903, parkName: "DENEME AÇIK", district: "KADIKÖY", lat: "40.99", lng: "29.03", capacity: 30, emptyCapacity: 1, workHours: "24 Saat" },
+  ];
+  const ids = (await q("select jobs.ispark_apply_list($1::jsonb) id", [JSON.stringify(list)])).map((r) => r.id).sort();
+  assert.deepEqual(ids, [901, 903]);
+  const lot = async (p: number) => (await q("select l.opens_at, l.address, o.free, o.measured_at from public.lots l left join public.lot_occupancy o on o.lot_id=l.id where l.ispark_id=$1", [p]))[0];
+  assert.equal((await lot(901)).opens_at, "08:00:00");
+  await q("select jobs.ispark_apply_detail(901, $1::jsonb)", [JSON.stringify([{ updateDate: "10.12.2026 01:00:02", tariff: "1 saat 50 TL", address: "Halaskargazi Cd." }])]);
+  await q("select jobs.ispark_apply_detail(903, $1::jsonb)", [JSON.stringify([{ updateDate: null, tariff: null, address: null }])]);
+  const a = await lot(901);
+  assert.equal(a.free, 37);
+  assert.equal(new Date(a.measured_at).toISOString(), "2026-12-09T22:00:02.000Z");
+  assert.equal(a.address, "Halaskargazi Cd.");
+  assert.equal((await lot(903)).free, null);
+});
+test("İSPARK aktarıcısının birleşik yanıtı tek seferde işlenir", async () => {
+  const body = [
+    { parkID: 911, parkName: "AKTARICI KATLI", district: "BEŞİKTAŞ", lat: "41.04", lng: "29.0", capacity: 60, emptyCapacity: 12, workHours: "24 Saat", updateDate: "11.12.2026 03:30:00", tariff: null, address: "Barbaros Blv." },
+    { parkID: 912, parkName: "AKTARICI AÇIK", district: "ÜSKÜDAR", lat: "41.02", lng: "29.01", capacity: 20, emptyCapacity: 1, workHours: "24 Saat", updateDate: null, tariff: null, address: null },
+  ];
+  assert.equal((await q("select jobs.ispark_apply($1::jsonb) n", [JSON.stringify(body)]))[0].n, 2);
+  const o = await q("select l.ispark_id, o.free, o.measured_at from public.lots l left join public.lot_occupancy o on o.lot_id=l.id where l.ispark_id in (911,912) order by 1");
+  assert.equal(o[0].free, 12);
+  assert.equal(new Date(o[0].measured_at).toISOString(), "2026-12-11T00:30:00.000Z");
+  assert.equal(o[1].free, null);
+});
